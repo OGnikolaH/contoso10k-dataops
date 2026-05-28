@@ -36,12 +36,6 @@ table Sales
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
-	measure 'Double Margin' = [Margin]*2
-		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
-		lineageTag: c1825beb-ee8f-4062-a0ad-57c6088773b6
-
-		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
-
 	column 'Order Number'
 		dataType: int64
 		isHidden
