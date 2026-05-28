@@ -31,6 +31,11 @@ table Sales
 
 		changedProperty = FormatString
 
+	measure 'Avg Age' = AVERAGE(Customer[Age])
+		lineageTag: 77d26297-7cf4-4555-a3f8-88f52a869403
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
 	column 'Order Number'
 		dataType: int64
 		isHidden
